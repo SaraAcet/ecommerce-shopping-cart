@@ -1,6 +1,5 @@
 # E-Commerce Web Application | E-Ticaret Web Uygulaması
 
-## English
 
 This project is a simple **E-Commerce web application** built using **HTML, CSS, and JavaScript**.
 
@@ -22,7 +21,6 @@ Users can browse products, add items to the shopping cart, and manage their cart
 
 ---
 
-## Türkçe
 
 Bu proje **HTML, CSS ve JavaScript kullanılarak geliştirilmiş basit bir E-Ticaret web uygulamasıdır.**
 
@@ -44,3 +42,4 @@ Kullanıcılar ürünleri görüntüleyebilir, sepete ekleyebilir ve alışveri�
 
 
 SARA ACET
+
