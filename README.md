@@ -1,32 +1,46 @@
-# DIVINE E-Ticaret Web Sitesi
+# E-Commerce Web Application | E-Ticaret Web Uygulaması
+
+## English
+
+This project is a simple **E-Commerce web application** built using **HTML, CSS, and JavaScript**.
+
+Users can browse products, add items to the shopping cart, and manage their cart.
+
+### Features
+
+* Product listing
+* Add to cart functionality
+* Shopping cart page
+* JSON-based product data
+
+### Technologies Used
+
+* HTML
+* CSS
+* JavaScript
+* JSON
+
+---
+
+## Türkçe
+
+Bu proje **HTML, CSS ve JavaScript kullanılarak geliştirilmiş basit bir E-Ticaret web uygulamasıdır.**
+
+Kullanıcılar ürünleri görüntüleyebilir, sepete ekleyebilir ve alışveriş sepetini yönetebilir.
+
+### Özellikler
+
+* Ürün listeleme
+* Sepete ürün ekleme
+* Alışveriş sepeti sayfası
+* JSON tabanlı ürün verileri
+
+### Kullanılan Teknolojiler
+
+* HTML
+* CSS
+* JavaScript
+* JSON
 
 
-
-Bu proje, DIVINE adında bir e-ticaret web sitesinin demo versiyonudur. Gerçek bir site olmayıp, frontend geliştirme becerilerini sergilemek ve geliştirmek amacıyla hazırlanmıştır.
-
-
-## Proje Hakkında
-
-DIVINE, kullanıcıların ürünleri görüntüleyebileceği ve sepetlerine ekleyebileceği basit ve kullanıcı dostu bir e-ticaret platformudur. İki ana sayfadan oluşmaktadır:
-
-1. **Mağaza Sayfası (Bağaza):**
-   - Kullanıcılar çeşitli ürünleri burada görüntüleyebilir.
-   - Ürünler arasında arama yapabilir ve filtreleme seçenekleri ile istedikleri ürünleri bulabilirler.
-   - Her ürünün detayı, fiyatı ve resmi bulunmaktadır.
- 
-2. **Sepet Sayfası:**
-   - Kullanıcılar mağaza sayfasından seçtikleri ürünleri burada görüntüleyebilirler.
-   - Sepetteki ürünlerin adetini artırabilir veya azaltabilirler.
-   - Toplam fiyat hesaplamaları otomatik olarak güncellenir.
-
-## Teknolojiler
-
-Bu proje şu teknolojiler kullanılarak geliştirilmiştir:
-- HTML5
-- CSS3
-- JavaScript
-
-## Gereksinimler
-
-- Web tarayıcısı (Chrome, Firefox, Safari, vb.)
-- Internet bağlantısı
+SARA ACET
